@@ -4,6 +4,8 @@
 (`#2563EB`). Pale blue bubbles (`#DCEBFF`) make your messages easy to find in
 native chats. The plugin contains only theme data and runs no code.
 
+![Cobalt Light theme preview](images/cover.png)
+
 ## Install
 
 In **Settings → Plugins**, search the Community marketplace for
@@ -17,7 +19,7 @@ orca plugin install zydtiger.cobalt-themes --catalog community
 To install a specific release directly from GitHub, use its tag.
 
 ```sh
-orca plugin install zydtiger/orca-cobalt-themes@v0.1.4
+orca plugin install zydtiger/orca-cobalt-themes@v0.1.5
 ```
 
 In **Settings → Appearance → Interface → Light theme**, choose **Cobalt Light**

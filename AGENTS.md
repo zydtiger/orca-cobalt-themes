@@ -12,6 +12,19 @@ manifest changes, also run `orca plugin validate . --json` and
 `orca plugin inspect . --json`. Confirm that only themes are contributed and
 no permissions are requested.
 
+## Cover screenshot
+
+Regenerate `images/cover.png` (`1600x1000` PNG, under the large-file hook
+limit) from a real isolated Orca window rather than a synthetic mockup. Launch
+the Orca binary directly with a temporary directory passed to both
+`--user-data-dir` and `ORCA_USER_DATA_PATH`. When running inside an existing
+Orca session, unset inherited `ORCA_*` variables before launching the app and
+invoke the CLI with `env -i PATH="$PATH" HOME="$HOME" ORCA_USER_DATA_PATH=<dir>`
+so commands target the isolated runtime. Install only this plugin and open only
+this repository in the isolated profile so no private workspaces appear,
+capture with `orca plugin shot local.cobalt-themes --window --out <file>`, and
+stop the isolated process and delete the temporary directory afterward.
+
 ## Git
 
 The public repository is `zydtiger/orca-cobalt-themes` on GitHub.

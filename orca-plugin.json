@@ -2,8 +2,12 @@
   "manifestVersion": 2,
   "id": "cobalt-themes",
   "name": "Cobalt Themes for Orca",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Cobalt Light adds blue primary controls and pale blue chat bubbles to Orca Light.",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Cobalt Light in Orca: native chat with pale blue user bubbles (#DCEBFF), cobalt blue Send button and primary controls (#2563EB), and file explorer"
+  },
   "engines": {
     "orca": ">=1.4.246"
   },
