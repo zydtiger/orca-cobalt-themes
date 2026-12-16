@@ -22,3 +22,12 @@ Get explicit approval for commits, pushes, merges, tags and releases.
 Write `prefix: imperative summary` without a scope or trailing period.
 Use `feat` for additions, `fix` for corrections, `docs` for documentation
 and `chore` for maintenance.
+
+## Releases
+
+The version in `orca-plugin.json` determines the annotated `vX.Y.Z` tag
+and GitHub release title. Before 1.0, bump the minor version for breaking
+changes to theme IDs or minimum Orca support and the patch for compatible
+changes. Publish from a validated, synchronized `main`. GitHub protects
+`refs/tags/v*` against updates and deletion. Never move a published tag.
+Keep version history in GitHub release notes and verify the tagged install.

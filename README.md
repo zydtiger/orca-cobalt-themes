@@ -6,10 +6,18 @@ native chats. The plugin contains only theme data and runs no code.
 
 ## Install
 
-With the Orca CLI available, run this command from any directory.
+In **Settings → Plugins**, search the Community marketplace for
+**Cobalt Themes for Orca** by **zydtiger**. You can also install from the
+same catalog with the Orca CLI.
 
 ```sh
-orca plugin install zydtiger/orca-cobalt-themes
+orca plugin install zydtiger.cobalt-themes --catalog community
+```
+
+To install a specific release directly from GitHub, use its tag.
+
+```sh
+orca plugin install zydtiger/orca-cobalt-themes@v0.1.4
 ```
 
 In **Settings → Appearance → Interface → Light theme**, choose **Cobalt Light**
@@ -35,3 +43,7 @@ To test a local copy, run these commands from the repository root.
 orca plugin validate . --json
 orca plugin install . --json
 ```
+
+## License
+
+[MIT](LICENSE)
