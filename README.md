@@ -35,10 +35,6 @@ independently alongside Orca's built-in theme. To switch back, choose
 If chat colors still match your terminal, turn off **Settings → Chat → Appearance
 → Match terminal interface**.
 
-## Cobalt Dark preview
-
-![Cobalt Dark theme preview](images/cobalt-dark.png)
-
 ## Customize
 
 Edit [the Cobalt Light palette](themes/cobalt-light.json) or
