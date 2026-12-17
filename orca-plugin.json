@@ -1,13 +1,21 @@
 {
   "manifestVersion": 2,
   "id": "cobalt-themes",
-  "name": "Cobalt Themes for Orca",
-  "version": "0.1.5",
-  "description": "Cobalt Light adds blue primary controls and pale blue chat bubbles to Orca Light.",
+  "name": "Cobalt Themes",
+  "version": "0.1.6",
+  "description": "Cobalt Light and Cobalt Dark add blue primary controls and cobalt-tinted chat bubbles to Orca's built-in themes.",
   "cover": {
     "path": "images/cover.png",
-    "alt": "Cobalt Light in Orca: native chat with pale blue user bubbles (#DCEBFF), cobalt blue Send button and primary controls (#2563EB), and file explorer"
+    "alt": "Diagonal split preview of Cobalt Light (top left) and Cobalt Dark (bottom right) in Orca native chat with blue primary controls and tinted user bubbles"
   },
+  "screenshots": [
+    {
+      "path": "images/cobalt-dark.png",
+      "alt": "Cobalt Dark in Orca: native chat with deep cobalt user bubbles (#1B3459), cobalt blue Send button (#2563EB), and file explorer",
+      "caption": "Cobalt Dark — Native chat",
+      "theme": "dark"
+    }
+  ],
   "engines": {
     "orca": ">=1.4.246"
   },
@@ -18,6 +26,11 @@
         "id": "cobalt-light",
         "title": "Cobalt Light",
         "path": "themes/cobalt-light.json"
+      },
+      {
+        "id": "cobalt-dark",
+        "title": "Cobalt Dark",
+        "path": "themes/cobalt-dark.json"
       }
     ]
   }

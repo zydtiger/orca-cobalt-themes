@@ -1,4 +1,4 @@
-# Cobalt Themes for Orca
+# Cobalt Themes
 
 Keep the plugin data-only. Preserve plugin and theme IDs across updates so
 Orca can restore saved selections. Update README.md when installation or
